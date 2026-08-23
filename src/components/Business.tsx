@@ -3,7 +3,7 @@ import { Metric } from './Metric'
 import { StatusBadge } from './StatusBadge'
 import { useCaseOverlay } from '@/hooks/useCaseOverlay'
 
-const excelProjectHref = '/projects/ne-besi-excel/index.html'
+const excelProjectHref = `${import.meta.env.BASE_URL}projects/ne-besi-excel/index.html`
 
 const assistantTags = [
   'тестирование персонала',

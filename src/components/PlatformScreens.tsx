@@ -1,10 +1,10 @@
 import { useState } from 'react'
 
 const screens = [
-  { src: '/projects/lk-platform/lk-platform-main.png', label: 'Главная' },
-  { src: '/projects/lk-platform/lk-platform-learning-system.png', label: 'Система обучения' },
-  { src: '/projects/lk-platform/lk-platform-professions.png', label: 'Программы по профессиям' },
-  { src: '/projects/lk-platform/lk-platform-management.png', label: 'Руководство' },
+  { src: `${import.meta.env.BASE_URL}projects/lk-platform/lk-platform-main.png`, label: 'Главная' },
+  { src: `${import.meta.env.BASE_URL}projects/lk-platform/lk-platform-learning-system.png`, label: 'Система обучения' },
+  { src: `${import.meta.env.BASE_URL}projects/lk-platform/lk-platform-professions.png`, label: 'Программы по профессиям' },
+  { src: `${import.meta.env.BASE_URL}projects/lk-platform/lk-platform-management.png`, label: 'Руководство' },
 ] as const
 
 export function PlatformScreens() {
