@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Не беси Excel — бесплатный браузерный тренажёр формул, горячих клавиш и практических навыков Excel." />
+  <title>Не беси Excel — учитесь работать в Excel без стресса</title>
+  <link rel="stylesheet" href="assets/css/shared.css" />
+  <link rel="stylesheet" href="assets/css/landing.css" />
+</head>
+<body>
+  <div class="landing-shell">
+    <header class="landing-header">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">X</span>
+        <span class="logo-text">
+          <strong>Не беси Excel</strong>
+          <span>Интерактивный тренажёр</span>
+        </span>
+      </a>
+      <a class="btn-secondary" href="trainer.html">Открыть тренажёр</a>
+    </header>
+
+    <section class="hero">
+      <article class="hero-card">
+        <span class="hero-badge">100 формул · 100 горячих клавиш · 0 установок</span>
+        <h1>Excel перестаёт бесить, когда всё понятно</h1>
+        <p class="hero-lead">
+          Пройдите короткую оценку уровня, найдите нужную формулу или сочетание клавиш
+          обычными словами, закрепите навык мини-проверками и отслеживайте прогресс.
+          Всё работает прямо в браузере — без регистрации и без Excel на компьютере.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="trainer.html">Начать обучение</a>
+          <a class="btn-secondary" href="trainer.html#assessment">Пройти оценку уровня</a>
+        </div>
+      </article>
+
+      <aside class="hero-visual hero-card" aria-label="Краткая статистика тренажёра">
+        <div class="mini-grid">
+          <div class="mini-cell">
+            <b>100</b>
+            <span>основных формул с примерами</span>
+          </div>
+          <div class="mini-cell">
+            <b>100</b>
+            <span>горячих клавиш и альтернатив</span>
+          </div>
+          <div class="mini-cell">
+            <b>10</b>
+            <span>вопросов в стартовой оценке</span>
+          </div>
+          <div class="mini-cell">
+            <b>SQLite</b>
+            <span>прогресс хранится локально</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="progressPreview" class="progress-card hidden" aria-live="polite">
+      <h3 id="progressGreeting">С возвращением!</h3>
+      <p>Продолжите с того места, где остановились. Ваш прогресс сохранён в этом браузере.</p>
+      <div class="progress-stats">
+        <span class="progress-pill">Уровень: <b id="progressScore">—</b></span>
+        <span class="progress-pill">Оценок: <b id="progressAssessments">0</b></span>
+        <span class="progress-pill">Запросов: <b id="progressRequests">0</b></span>
+      </div>
+      <p style="margin-top:14px;margin-bottom:0;">
+        <a class="btn-primary" href="trainer.html" style="text-decoration:none;display:inline-flex;">Продолжить обучение</a>
+      </p>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Что внутри тренажёра</h2>
+        <p>Четыре раздела, которые закрывают типичные боли при работе с таблицами.</p>
+      </div>
+      <div class="features">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📊</div>
+          <h3>Оценка уровня</h3>
+          <p>Диагностика от 0 до 10 баллов до обучения и повторно после практики.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">ƒx</div>
+          <h3>Справочник формул</h3>
+          <p>Смысловой поиск, алгоритмы, ситуационные примеры и мини-тренировки.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⌨️</div>
+          <h3>Горячие клавиши</h3>
+          <p>Найдите нужное действие словами и проверьте себя в коротких тестах.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📈</div>
+          <h3>Прогресс и экспорт</h3>
+          <p>График результатов, статистика и выгрузка SQLite-базы на диск.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Как это работает</h2>
+        <p>Три шага — от «не понимаю, что нажать» до уверенной работы.</p>
+      </div>
+      <div class="steps">
+        <article class="step-card">
+          <div class="step-number">1</div>
+          <h3>Оцените старт</h3>
+          <p>Пройдите короткий тест и узнайте, с какого уровня начинать обучение.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-number">2</div>
+          <h3>Учитесь на задачах</h3>
+          <p>Опишите задачу обычными словами — тренажёр подберёт формулу или сочетание клавиш.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-number">3</div>
+          <h3>Закрепите результат</h3>
+          <p>Выполните мини-проверки и повторите оценку, чтобы увидеть рост на графике.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Готовы перестать беситься?</h2>
+      <p>Откройте тренажёр — он бесплатный, работает офлайн после первой загрузки и не требует аккаунта.</p>
+      <a class="btn-secondary" href="trainer.html">Перейти к тренажёру</a>
+    </section>
+
+    <footer class="landing-footer">
+      «Не беси Excel» — статический сайт без серверной части.<br />
+      Данные хранятся только в вашем браузере. Интернет нужен для первой загрузки библиотек.
+    </footer>
+  </div>
+
+  <a
+    href="trainer.html#assessment"
+    class="cursor-test-key"
+    id="cursorTestKey"
+    aria-label="Начать тестирование — перейти к оценке уровня"
+    title="Начать тестирование"
+  >
+    <span class="cursor-test-key-cap" aria-hidden="true"></span>
+    <span class="cursor-test-key-label">Начать тестирование</span>
+  </a>
+
+  <button
+    type="button"
+    class="theme-toggle"
+    id="themeToggle"
+    aria-label="Включить тёмную тему"
+    title="Переключить светлую и тёмную тему"
+  >
+    <span id="themeToggleIcon" aria-hidden="true">🌙</span>
+  </button>
+
+  <script src="assets/js/landing.js" defer></script>
+</body>
+</html>
